@@ -8,8 +8,9 @@ int main() {
 	Tb(4, 6.0);
 	Tb(2, 4.0);
 	for (int i = 0; i < 5; i++) {
-		cout << Tb[i] << " ";
+		cout << Tb[i] << endl;
 	}
-	cout << endl;
 	
+	
+
 }
